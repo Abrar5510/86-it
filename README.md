@@ -1,5 +1,7 @@
 # 86 It
 
+![86 It: kitchen display with a voice command](docs/cover.png)
+
 **Kitchen voice control, built on the AssemblyAI Voice Agent API.**
 A cook says "86 salmon" into a headset. The moment the transcript lands, salmon is greyed out on the kitchen display, on the servers' screen and on the online ordering page. Cooks can also say "Fire 12", "Bump 4", "How long on 7?" or "All day fries" without touching a screen.
 
